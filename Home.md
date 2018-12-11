@@ -11,10 +11,10 @@ This plugin uses jsmind javascript tool to design the schemas.
 You can find it here: https://github.com/hizzgdev/jsmind
 
 In Progress courses can be opened until activities or resources:
-![In progress courses](http://lrsdata.com/images/mindmapcourses.png)
+![In progress courses](http://lrs.annulab.com/images/images/mindmapcourses.png)
 
 And Past courses can be opened also: 
-![Past courses](http://lrsdata.com/images/mindmapcourses1.png)
+![Past courses](http://lrs.annulab.com/images/images/mindmapcourses1.png)
 
 
 
