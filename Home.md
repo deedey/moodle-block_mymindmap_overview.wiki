@@ -1,7 +1,7 @@
 Welcome to the moodle-block_mymindmap_overview wiki!
 
 **Mod icons added on 18/12/2018**
-![module icone](https://lrsdata.com/images/images/mod_icons.png)
+![module icone](https://lrsdata.com/images/mod_icons.png)
 The mymindmap_overview block otherwise presents the courses in the dashboard. 
 
 Everyone knows the block myoverview which presents in a paginated form the courses which one is registered in the dashboard.
@@ -16,10 +16,10 @@ You can find it here:
 **https://github.com/hizzgdev/jsmind**
 
 **In Progress courses can be opened until activities or resources**:
-![In progress courses](https://lrsdata.com/images/images/mindmapcourses.png)
+![In progress courses](https://lrsdata.com/images/mindmapcourses.png)
 
 And **Past courses can be opened also**: 
-![Past courses](https://lrsdata.com/images/images/mindmapcourses1.png)
+![Past courses](https://lrsdata.com/images/mindmapcourses1.png)
 
 
 
